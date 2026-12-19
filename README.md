@@ -16,10 +16,17 @@ Add a board later: pair it with HA (Matter), put it in the panel's area. That's 
 
 ## Install
 
-1. In HACS: **⋮ → Custom repositories**, add this repository's URL, category **Integration**.
-2. Search HACS for **TLED**, download it, and restart Home Assistant.
-3. HA shows **TLED** under Settings → Devices & services → Discovered as soon as a TLED
+Home Assistant 2026.11 and newer (built-in Marketplace, which replaced HACS):
+
+1. **Settings → Marketplace** (accept the community-content notice the first time).
+2. **Add from link** (upper right) → enter `recRent/tled-homeassistant` → **Add**.
+   If asked for a type, choose **Integration**. Connect GitHub if prompted.
+3. Open the TLED page → **Install**. Restart Home Assistant if a repair asks you to.
+4. **Settings → Devices & services**: TLED appears under **Discovered** as soon as a TLED
    panel is on the network. Click **Add**. (Or: Add Integration → TLED.)
+
+Older Home Assistant with HACS: HACS → ⋮ → Custom repositories → this repository's URL,
+category Integration → download → restart.
 
 ### Panel and board requirements
 
