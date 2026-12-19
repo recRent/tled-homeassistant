@@ -1,0 +1,14 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "TLED",
+        "description": "Keeps TLED scene panels in sync with the TLED lighting boards in the same room. There is nothing to configure: put each panel and board in an area, and each panel shows the boards in its area."
+      }
+    },
+    "abort": {
+      "already_configured": "TLED is already set up.",
+      "single_instance_allowed": "TLED is already set up."
+    }
+  }
+}
